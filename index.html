@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spideyy – Graphic Designer & Founder of Razor Gaming</title>
+<meta name="description" content="Portfolio of Spideyy: graphic designer and Founder of Razor Gaming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#D90F2B;--blue:#1738B8;--navy:#0A0F2E;--white:#F7F7FB;--ink:#0A0F2E;
+--display:'Bangers',Impact,sans-serif;--body:'Instrument Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font:400 1.0625rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+.dots{background-image:radial-gradient(rgba(10,15,46,.28) 18%,transparent 20%);background-size:14px 14px}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.02em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;position:relative;z-index:2}
+nav .logo{margin:0;display:block}
+nav .logo img{display:block;width:56px;height:56px;border-radius:50%;border:3px solid var(--navy);box-shadow:3px 3px 0 var(--navy)}
+nav a{margin-left:1.1rem;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{position:relative;overflow:hidden;background-color:var(--red);padding-bottom:clamp(3rem,8vw,5rem)}
+#web{position:absolute;top:0;right:0;width:min(70vw,560px);height:auto;color:var(--white);opacity:.55;pointer-events:none}
+#web path{fill:none;stroke:currentColor;stroke-width:1.5}
+.hero .wrap{position:relative}
+.hg{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;padding-top:clamp(1rem,4vw,3rem)}
+h1{font-size:clamp(4.5rem,16vw,10rem);line-height:.9;color:var(--white);-webkit-text-stroke:3px var(--navy);paint-order:stroke fill;text-shadow:7px 7px 0 var(--blue)}
+.tag{font:600 1.15rem/1.4 var(--body);margin-top:1.25rem;background:var(--navy);display:inline-block;padding:.5rem 1rem;transform:rotate(-1.5deg)}
+.btns{margin-top:1.75rem;display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--white);color:var(--navy);font-weight:600;padding:.8rem 1.4rem;border:3px solid var(--navy);box-shadow:5px 5px 0 var(--navy);text-decoration:none}
+.btn:hover{background:var(--blue);color:#fff}
+.btn.alt{background:var(--blue);color:#fff}
+.btn.alt:hover{background:var(--white);color:var(--navy)}
+.pfp{border:6px solid var(--navy);box-shadow:12px 12px 0 var(--blue);transform:rotate(2deg);background:var(--navy);max-width:420px;justify-self:center}
+.pfp img{display:block;width:100%;height:auto}
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+h2{font-size:clamp(2.5rem,8vw,4.5rem);line-height:1;margin-bottom:1.5rem}
+h2 i{font-style:normal;color:var(--red);-webkit-text-stroke:0}
+.about{background:var(--white);color:var(--navy)}
+.about p{max-width:62ch;margin-bottom:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin-top:1.25rem}
+.chips li{background:var(--red);color:#fff;padding:.3rem 1rem;font-weight:600;transform:skew(-8deg)}
+.razor{background:var(--blue)}
+.razor .box{background:var(--navy);border:4px solid var(--white);box-shadow:10px 10px 0 var(--red);padding:clamp(1.5rem,4vw,2.5rem);max-width:760px}
+.razor p{margin-bottom:1rem;max-width:60ch}
+.skills{display:grid;grid-template-columns:1fr 1fr}
+.skills>div{padding:3rem 1.5rem}
+.skills .d{background:var(--navy)}
+.skills .g{background:var(--red)}
+.skills ul{list-style:none;padding:0}
+.skills li{padding:.5rem 0;border-top:2px solid currentColor}
+.skills h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:1rem}
+.skills.one{grid-template-columns:1fr}.skills .in{max-width:520px;margin:0 auto}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.75rem}
+.card{display:block;text-decoration:none;background:var(--white);color:var(--navy);border:4px solid var(--white);box-shadow:8px 8px 0 var(--red)}
+.card:hover{box-shadow:8px 8px 0 var(--blue)}
+.thumb{aspect-ratio:4/3;display:grid;place-items:center;font:400 3rem var(--display);color:#fff;letter-spacing:.04em}
+.card:nth-child(1) .thumb{background-color:var(--blue)}
+.card:nth-child(2) .thumb{background-color:var(--red)}
+.card:nth-child(3) .thumb{background-color:var(--navy)}
+.card div.t{padding:1rem 1.1rem 1.2rem}
+.card h3{font-size:1.6rem}
+.contact{background:var(--red);text-align:center}
+.contact h2{font-size:clamp(2.75rem,10vw,6rem);-webkit-text-stroke:2px var(--navy);paint-order:stroke fill;text-shadow:5px 5px 0 var(--navy)}
+.contact p{margin-bottom:1.75rem}
+.contact .btns{justify-content:center;gap:1.25rem}
+.ic{display:flex;align-items:center;justify-content:center;width:76px;height:76px;border-radius:50%;border:4px solid var(--navy);box-shadow:5px 5px 0 var(--navy);text-decoration:none;color:#fff}
+.ic svg{width:40px;height:40px}
+.ic:hover{transform:translate(-2px,-2px)}
+.ic.ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.ic.dc{background:#5865F2}
+.ic.em{background:#fff;color:#EA4335}
+footer{padding:1.5rem 0;font-size:.9rem;text-align:center;background:var(--navy)}
+@media(max-width:760px){.hg{grid-template-columns:1fr}.pfp{max-width:300px}.skills{grid-template-columns:1fr}.skills .in{max-width:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero dots" id="top">
+  <svg id="web" viewBox="0 0 400 400" aria-hidden="true"></svg>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top" aria-label="Spideyy home"><img src="logo.png" alt="Spideyy logo"></a>
+      <div><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hg">
+      <div>
+        <h1>Spideyy</h1>
+        <p class="tag">Graphic Designer</p>
+        <div class="btns">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn alt" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="pfp"><img src="profile.jpg" alt="Spideyy in a Spider-Man mask and hoodie, sitting on a red sports car at night"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>Your friendly neighborhood <i>creator</i></h2>
+      <p>I’m Spideyy. I design the visuals that make brands stand out, from logos and posters to full brand looks.</p>
+      <p>Every design I make is built to look sharp and work everywhere it’s used.</p>
+      <ul class="chips"><li>Graphic designer</li><li>Gamer</li><li>Open to new projects</li></ul>
+    </div>
+  </section>
+
+  <section id="razor" class="razor dots">
+    <div class="wrap">
+      <div class="box">
+        <h2>Founder of Razor Gaming</h2>
+        <p>I started Razor Gaming to bring players together and give them a brand worth being part of. I run it from the front: the community, the look, and the tech behind it.</p>
+        <p>Everything you see on Razor Gaming, from the logo to the website, is built by me.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="skills one">
+    <div class="g dots"><div class="in">
+      <h2>Graphic designer</h2>
+      <ul><li>Logos and brand identity</li><li>Gaming banners and overlays</li><li>Posters and social media</li><li>UI and layout design</li></ul>
+    </div></div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <div class="grid">
+        <a class="card" href="#"><div class="thumb dots">WEB</div><div class="t"><h3>Project one</h3><p>Replace with a site or app you built.</p></div></a>
+        <a class="card" href="#"><div class="thumb dots">LOGO</div><div class="t"><h3>Project two</h3><p>Replace with a logo or brand project.</p></div></a>
+        <a class="card" href="#"><div class="thumb dots">POSTER</div><div class="t"><h3>Project three</h3><p>Replace with a poster or gaming banner.</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact dots">
+    <div class="wrap">
+      <h2>Let’s team up</h2>
+      <p>Got a project, a logo to design, or a site to build? Reach out.</p>
+      <div class="btns">
+        <a class="ic ig" href="https://instagram.com/itzzz_tanush_70" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a class="ic dc" href="https://discord.com/users/861973482895310868" target="_blank" rel="noopener" aria-label="Discord" title="Discord"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg></a>
+        <a class="ic em" href="mailto:chavantanush8845@gmail.com.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 7l9 6.5L21 7"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="y"></span> Spideyy ·Building Razor Gaming</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+(function(){
+  var svg=document.getElementById('web'),NS='http://www.w3.org/2000/svg',c=[400,0];
+  var ends=[[0,10],[0,170],[50,330],[200,400],[400,400]],paths=[];
+  ends.forEach(function(e){paths.push('M'+c+'L'+e)});
+  [.2,.4,.6,.8,1].forEach(function(t){
+    var pts=ends.map(function(e){return[c[0]+(e[0]-c[0])*t,c[1]+(e[1]-c[1])*t]});
+    var d='M'+pts[0];
+    for(var i=1;i<pts.length;i++){
+      var a=pts[i-1],b=pts[i],mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2;
+      d+='Q'+(mx+(c[0]-mx)*.18)+','+(my+(c[1]-my)*.18)+' '+b;
+    }
+    paths.push(d);
+  });
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  paths.forEach(function(d,i){
+    var p=document.createElementNS(NS,'path');p.setAttribute('d',d);svg.appendChild(p);
+    if(reduce)return;
+    var L=p.getTotalLength();
+    p.style.strokeDasharray=L;p.style.strokeDashoffset=L;
+    p.getBoundingClientRect();
+    p.style.transition='stroke-dashoffset 1.1s ease-out '+(i<5?i*.08:.4+(i-5)*.15)+'s';
+    p.style.strokeDashoffset=0;
+  });
+})();
+</script>
+</body>
+</html>
